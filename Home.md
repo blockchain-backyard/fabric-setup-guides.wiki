@@ -11,3 +11,4 @@ eg: 1 org w/ orderer on h1, another org on h2)?
 9. How do we run a blockchain network with nodes running on different cloud providers (eg, one org on IBM Cloud platform and another on Azure/other platform)?
 10. Design a simple bys(econd)n with different organization setup/number of peers but looking exactly like the default byfn.
 11. Once byfn is running, add a new orderer node/org to a channel.
+12. On a running peer in a channel, inspect the number of blocks, ledger state etc from a cli.
